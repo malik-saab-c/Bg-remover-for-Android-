@@ -1,0 +1,6 @@
+{
+  "name": "BG Remover Studio",
+  "description": "On-Device ONNX Background Removal Studio running completely offline with customizable backdrop, manual touch-up tools, edge tuning, and HD export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
